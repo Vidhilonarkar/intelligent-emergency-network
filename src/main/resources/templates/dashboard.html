@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>IECN Control Center</title>
+
+    <link rel="stylesheet" href="/css/dashboard.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <h1>🚨 IECN CONTROL CENTER</h1>
+
+    <div id="clock"></div>
+
+</header>
+
+<!-- Statistics -->
+
+<section class="stats">
+
+    <div class="card">
+        <h3>Total Messages</h3>
+        <h1 id="totalMessages">10</h1>
+    </div>
+
+    <div class="card">
+        <h3>High Priority</h3>
+        <h1 id="highPriority">0</h1>
+    </div>
+
+    <div class="card">
+        <h3>Queue Size</h3>
+        <h1 id="queueSize">0</h1>
+    </div>
+
+</section>
+<section class="systemStatus">
+
+    <div class="statusCard">
+
+        <h2>🟢 System Status</h2>
+
+        <h3>ONLINE</h3>
+
+    </div>
+
+    <div class="statusCard">
+
+        <h2>👮 Active Operators</h2>
+
+        <h3>3</h3>
+
+    </div>
+
+    <div class="statusCard">
+
+        <h2>🚨 Emergency Level</h2>
+
+        <h3 id="level">NORMAL</h3>
+
+    </div>
+
+</section>
+<!-- Latest Emergency -->
+
+<section class="latestEmergency">
+
+<h2>Latest Emergency</h2>
+
+<div class="info">
+
+<p><b>Service :</b> <span id="sender"></span></p>
+
+<p><b>Receiver :</b> <span id="receiver"></span></p>
+
+<p><b>Priority :</b> <span id="priority"></span></p>
+
+<p><b>Location :</b> <span id="location"></span></p>
+
+<p><b>Title :</b> <span id="title"></span></p>
+
+<p><b>Description :</b> <span id="description"></span></p>
+
+<p><b>Time :</b> <span id="time"></span></p>
+
+</div>
+
+</section>
+<section class="priorityPanel">
+
+<h2>Priority Distribution</h2>
+
+<div class="progressBox">
+
+<p>HIGH</p>
+
+<div class="progress">
+
+<div id="highBar" class="high"></div>
+
+</div>
+
+</div>
+
+<div class="progressBox">
+
+<p>MEDIUM</p>
+
+<div class="progress">
+
+<div id="mediumBar" class="medium"></div>
+
+</div>
+
+</div>
+
+<div class="progressBox">
+
+<p>LOW</p>
+
+<div class="progress">
+
+<div id="lowBar" class="low"></div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Emergency Table -->
+
+<section class="tableContainer">
+
+<h2>Emergency Log</h2>
+
+<table>
+
+<thead>
+
+<tr>
+
+    <th>ID</th>
+<th>Sender</th>
+<th>Receiver</th>
+<th>Priority</th>
+<th>Location</th>
+<th>Title</th>
+<th>Description</th>
+
+
+</tr>
+
+</thead>
+
+<tbody id="tableBody">
+
+</tbody>
+
+</table>
+
+</section>
+<section class="notifications">
+
+<h2>🔔 Recent Activity</h2>
+
+<ul id="activity">
+
+<li>Waiting for messages...</li>
+
+</ul>
+
+</section>
+<footer>
+
+IECN © 2026
+
+</footer>
+
+<script src="/js/dashboard.js"></script>
+
+</body>
+
+</html>

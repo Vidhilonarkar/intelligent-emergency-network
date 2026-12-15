@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Emergency Registration | IECN</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+
+</head>
+
+<body>
+
+<div class="register-container">
+
+    <div class="register-box">
+
+        <h1>🚨 Register Emergency</h1>
+
+        <p>
+            Fill in the emergency details below.
+        </p>
+
+        <form id="emergencyForm">
+
+            <label>Emergency Service</label>
+
+            <select id="sender">
+
+                <option value="">Select Service</option>
+
+                <option>AMBULANCE</option>
+
+                <option>POLICE</option>
+
+                <option>FIRE_BRIGADE</option>
+
+                <option>HOSPITAL</option>
+
+                <option>CITIZEN</option>
+
+            </select>
+
+
+            <label>Receiver</label>
+
+            <select id="receiver">
+
+                <option>HOSPITAL</option>
+                <option>POLICE</option>
+                <option>FIRE_BRIGADE</option>
+                <option>AMBULANCE</option>
+
+            </select>
+
+
+            <label>Priority</label>
+
+            <select id="priority">
+
+                <option>HIGH</option>
+
+                <option>MEDIUM</option>
+
+                <option>LOW</option>
+
+            </select>
+
+
+            <label>Location</label>
+
+            <input
+                type="text"
+                id="location"
+                placeholder="Enter Location"
+                required>
+
+
+            <label>Emergency Title</label>
+
+            <input
+                type="text"
+                id="title"
+                placeholder="Road Accident"
+                required>
+
+
+            <label>Description</label>
+
+            <textarea
+                id="description"
+                rows="5"
+                placeholder="Describe the emergency..."
+                required></textarea>
+
+
+            <button type="submit">
+
+                🚑 Submit Emergency
+
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+<script src="/js/register.js"></script>
+
+</body>
+
+</html>
